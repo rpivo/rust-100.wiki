@@ -1,1 +1,1 @@
-Welcome to the rust-100 wiki!
+- [1: Checking the Currently Installed Version of Rust & Rustup](https://github.com/rpivo/rust-100/wiki/1:-Checking-the-Currently-Installed-Version-of-Rust-&-Rustup)
