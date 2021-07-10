@@ -25,3 +25,13 @@ fn main() {
 // 1
 // 1
 ```
+
+You can access a particular index of an array with bracket notation.
+
+```rs
+fn main() {
+    let a = [1, 2, 3];
+    
+    println!("{}", a[2]); // 3
+}
+```
