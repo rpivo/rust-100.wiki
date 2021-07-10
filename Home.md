@@ -5,4 +5,4 @@
 - [5. The Main Function](https://github.com/rpivo/rust-100/wiki/5.-The-Main-Function)
 - [6. Introduction to Macros](https://github.com/rpivo/rust-100/wiki/6.-Introduction-to-Macros)
 - [7. Mutable & Immutable Variables](https://github.com/rpivo/rust-100/wiki/7.-Mutable-&-Immutable-Variables)
-- [7. Using the `println!` Macro](https://github.com/rpivo/rust-100/wiki/7.-Using-the-%60println!%60-Macro)
+- [8. Using the `println!` Macro](https://github.com/rpivo/rust-100/wiki/8.-Using-the-%60println!%60-Macro)
