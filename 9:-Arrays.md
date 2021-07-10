@@ -18,9 +18,7 @@ You can also use the `[T; N]` (type and count) syntax to declare an array contai
 fn main() {
     let a = [1; 3];
     
-    for n in a {
-        println!("{}", n);
-    }
+    for n in a { println!("{}", n); }
 }
 
 // 1
