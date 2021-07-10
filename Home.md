@@ -4,5 +4,5 @@
 - [4. Compiling & Running Projects With Cargo](https://github.com/rpivo/rust-100/wiki/4.-Compiling-&-Running-Projects-With-Cargo)
 - [5. The Main Function](https://github.com/rpivo/rust-100/wiki/5.-The-Main-Function)
 - [6. Introduction to Macros](https://github.com/rpivo/rust-100/wiki/6.-Introduction-to-Macros)
-- [6. Mutable & Immutable Variables](https://github.com/rpivo/rust-100/wiki/6.-Mutable-&-Immutable-Variables)
+- [7. Mutable & Immutable Variables](https://github.com/rpivo/rust-100/wiki/7.-Mutable-&-Immutable-Variables)
 - [7. Using the `println!` Macro](https://github.com/rpivo/rust-100/wiki/7.-Using-the-%60println!%60-Macro)
