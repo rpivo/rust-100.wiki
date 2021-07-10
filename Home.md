@@ -3,4 +3,4 @@
 - [3. Creating a Rust Project With Cargo](https://github.com/rpivo/rust-100/wiki/3.-Creating-a-Rust-Project-With-Cargo)
 - [4. Compiling & Running Projects With Cargo](https://github.com/rpivo/rust-100/wiki/4.-Compiling-&-Running-Projects-With-Cargo)
 - [5. Introduction to Macros](https://github.com/rpivo/rust-100/wiki/5.-Introduction-to-Macros)
-- [6. Using the `println!` Macro](https://github.com/rpivo/rust-100/wiki/6.-Using-the-%60println!%60-Macro)
+- [6. Using the `println!` Macro](https://github.com/rpivo/rust-100/wiki/7.-Using-the-%60println!%60-Macro)
