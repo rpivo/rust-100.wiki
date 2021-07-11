@@ -7,5 +7,5 @@
 - [07. Mutable & Immutable Variables](https://github.com/rpivo/rust-100/wiki/07.-Mutable-&-Immutable-Variables)
 - [08. Using the `println!` Macro](https://github.com/rpivo/rust-100/wiki/08.-Using-the-%60println!%60-Macro)
 - [09: Scalar & Compound Data Types](https://github.com/rpivo/rust-100/wiki/09:-Scalar-&-Compound-Data-Types)
-- [10: Primitive Integer Types](https://github.com/rpivo/rust-100/wiki/10:-Primitive-Integer-Types)
+- [10: Integer Types](https://github.com/rpivo/rust-100/wiki/10:-Integer-Types)
 - [10: Introduction to Arrays](https://github.com/rpivo/rust-100/wiki/10:-Introduction-to-Arrays)
