@@ -3,7 +3,7 @@
 - [03. Creating a Rust Project With Cargo](https://github.com/rpivo/rust-100/wiki/03.-Creating-a-Rust-Project-With-Cargo)
 - [04. Compiling & Running Projects With Cargo](https://github.com/rpivo/rust-100/wiki/04.-Compiling-&-Running-Projects-With-Cargo)
 - [05. The Main Function](https://github.com/rpivo/rust-100/wiki/05.-The-Main-Function)
-- [6. Introduction to Macros](https://github.com/rpivo/rust-100/wiki/6.-Introduction-to-Macros)
+- [06. Introduction to Macros](https://github.com/rpivo/rust-100/wiki/06.-Introduction-to-Macros)
 - [7. Mutable & Immutable Variables](https://github.com/rpivo/rust-100/wiki/7.-Mutable-&-Immutable-Variables)
 - [8. Using the `println!` Macro](https://github.com/rpivo/rust-100/wiki/8.-Using-the-%60println!%60-Macro)
 - [9: Scalar & Compound Data Types](https://github.com/rpivo/rust-100/wiki/9:-Scalar-&-Compound-Data-Types)
