@@ -10,3 +10,8 @@ These types are single, non-list values. They can be used as building-blocks to 
 - characters
 
 ### Compound Types
+
+These are primitive lists.
+
+- arrays
+- tuples
