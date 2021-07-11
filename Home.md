@@ -6,4 +6,4 @@
 - [6. Introduction to Macros](https://github.com/rpivo/rust-100/wiki/6.-Introduction-to-Macros)
 - [7. Mutable & Immutable Variables](https://github.com/rpivo/rust-100/wiki/7.-Mutable-&-Immutable-Variables)
 - [8. Using the `println!` Macro](https://github.com/rpivo/rust-100/wiki/8.-Using-the-%60println!%60-Macro)
-- [9: Introduction to Arrays](https://github.com/rpivo/rust-100/wiki/9:-Introduction-to-Arrays)
+- [10: Introduction to Arrays](https://github.com/rpivo/rust-100/wiki/10:-Introduction-to-Arrays)
