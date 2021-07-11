@@ -2,6 +2,8 @@ We've already seen a few different data types in previous lessons. Rust's data t
 
 ### Scalar Types
 
+These types are single, non-list values. They can be used as building-blocks to "scale up" into greater types.
+
 - integers
 - floating-point numbers
 - Boolean
