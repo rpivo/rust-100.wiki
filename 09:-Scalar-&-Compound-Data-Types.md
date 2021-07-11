@@ -2,6 +2,8 @@ We've already seen a few different data types in previous lessons. Rust's data t
 
 Below are a list of primitive types separated by these two categories. Note that many built-in structures (like vectors) are made from these types.
 
+Note that many types have variants, which each have different qualities and bit lengths.
+
 ### Scalar Types
 
 These types are single, values. They can be used as building-blocks to "scale up" into greater types like arrays or other type of lists.
