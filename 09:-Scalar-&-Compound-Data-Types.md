@@ -1,6 +1,6 @@
 We've already seen a few different data types in previous lessons. Rust's data types are divided up into two categories: **scalar types** and **compound types**.
 
-Below are a list of primitive types in Rust. Note that many built-in structures (like vectors) are made from these types.
+Below are a list of primitive types separated by these two categories. Note that many built-in structures (like vectors) are made from these types.
 
 ### Scalar Types
 
