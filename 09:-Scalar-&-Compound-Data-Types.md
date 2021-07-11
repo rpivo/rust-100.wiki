@@ -4,7 +4,7 @@ Below are a list of primitive types separated by these two categories. Note that
 
 ### Scalar Types
 
-These types are single, non-list values. They can be used as building-blocks to "scale up" into greater types.
+These types are single, values. They can be used as building-blocks to "scale up" into greater types like arrays or other type of lists.
 
 - integers
 - floating-point numbers
